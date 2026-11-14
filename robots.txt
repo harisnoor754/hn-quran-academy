@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://harisnoor754.github.io/hn-quran-academy/sitemap.xml
