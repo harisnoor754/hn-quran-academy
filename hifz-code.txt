@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Online Hifz Quran Classes for Kids & Adults | HN Quran Academy</title>
+<meta name="description" content="Memorize the Holy Quran online with one-to-one 30-minute Hifz classes, regular revision and male and female teachers. Two-day free trial.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://harisnoor754.github.io/hn-quran-academy/hifz.html">
+<meta property="og:title" content="Online Hifz Quran Classes for Kids & Adults | HN Quran Academy">
+<meta property="og:description" content="Memorize the Holy Quran online with one-to-one 30-minute Hifz classes, regular revision and male and female teachers. Two-day free trial.">
+<meta property="og:url" content="https://harisnoor754.github.io/hn-quran-academy/hifz.html">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="main-header">
+<img src="logo/file_0000000088688211a267f4bf818e15f0.png" alt="HN Quran Academy Logo" class="academy-logo">
+<h1>Online Hifz-ul-Quran Classes</h1>
+<p>Memorize the Holy Quran step by step</p>
+</header>
+<nav class="navbar">
+<a href="index.html">Home</a>
+<a href="online-quran-classes.html">Online Quran Classes</a>
+<a href="fees.html">Fee Packages</a>
+</nav>
+<main>
+<section>
+<h2>Who Can Join?</h2>
+<p>Children and adults who can read the Quran can start Hifz. Beginners can first learn through our <a href="noorani-qaida.html">Noorani Qaida course</a>.</p>
+</section>
+<section>
+<h2>How Memorization Works</h2>
+<ul>
+<li>Sabaq: the new lesson</li>
+<li>Sabqi: revision of recent lessons</li>
+<li>Manzil: revision of older portions</li>
+<li>Recitation checked by your teacher with Tajweed</li>
+</ul>
+</section>
+<section>
+<h2>How Our Classes Work</h2>
+<ul>
+<li>One-to-one online classes of 30 minutes</li>
+<li>Monday to Saturday, with timings arranged for your time zone</li>
+<li>Male and female teachers</li>
+<li>Two-day free trial</li>
+</ul>
+<p><a href="fees.html">See monthly fee packages</a></p>
+</section>
+<section>
+<h2>Book Your Free Trial</h2>
+<a class="button" href="https://wa.me/923160119135" target="_blank" rel="noopener">Contact Us on WhatsApp</a>
+</section>
+</main>
+<footer><p>&copy; 2026 HN Quran Academy. All rights reserved.</p></footer>
+</body>
+</html>

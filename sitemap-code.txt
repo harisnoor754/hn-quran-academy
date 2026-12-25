@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://harisnoor754.github.io/hn-quran-academy/</loc></url>
+  <url><loc>https://harisnoor754.github.io/hn-quran-academy/online-quran-classes.html</loc></url>
+  <url><loc>https://harisnoor754.github.io/hn-quran-academy/fees.html</loc></url>
+  <url><loc>https://harisnoor754.github.io/hn-quran-academy/noorani-qaida.html</loc></url>
+  <url><loc>https://harisnoor754.github.io/hn-quran-academy/tajweed.html</loc></url>
+  <url><loc>https://harisnoor754.github.io/hn-quran-academy/hifz.html</loc></url>
+</urlset>
